@@ -76,7 +76,7 @@ Course caches, settings and downloads stay on your computer. If you enable the A
 
 ## 许可 · License
 
-[MIT](LICENSE)。第三方组件见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。第三方组件见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 本项目为独立工具，与 Instructure 或任何学校无关联。"Canvas" 是 Instructure, Inc. 的商标。
 
